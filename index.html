@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>แผนเดินทาง สุราษฎร์ฯ → กรุงเทพฯ</title>
+<meta name="claude:search" content="เว็บแอปแผนเดินทางสองวัน 17-18 ธันวาคม จากสุราษฎร์ธานีไปกรุงเทพฯ สไตล์ Tailwind โทนเขียวมรกต มีไอคอน แท็บเส้นทาง เวลา วัด ที่พัก แวะคลังแม็กพระราม 2 บางกระดี่ และนอนสมุทรสาคร ใช้บนมือถือ">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Sarabun:wght@400;500;600&display=swap">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['Sarabun','system-ui','sans-serif'],head:['Mitr','Sarabun','sans-serif']}}}}</script>
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+</style>
+<style type="text/tailwindcss">
+@layer components{
+.card{@apply rounded-3xl bg-white p-5 shadow-md shadow-emerald-900/10 ring-1 ring-emerald-900/5}
+.btn{@apply inline-flex min-h-[48px] items-center gap-2 rounded-full bg-emerald-700 px-5 text-[15px] font-medium text-white shadow-md shadow-emerald-800/30 active:scale-95 transition dark:bg-emerald-600}
+.btn-o{@apply inline-flex min-h-[44px] items-center gap-2 rounded-full bg-emerald-100 px-4 text-[15px] font-medium text-emerald-900 ring-1 ring-emerald-700/20 active:scale-95 transition dark:bg-emerald-900/30 dark:text-emerald-200}
+.ic{@apply h-5 w-5 shrink-0 fill-none stroke-current}
+.muted{@apply text-[15px] leading-relaxed text-stone-600}
+.h2{@apply mb-3 flex items-center gap-2 font-head text-xl font-normal text-stone-900 dark:text-stone-100}
+.chip{@apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-[13px] font-medium}
+.tab{@apply flex min-h-[54px] flex-1 flex-col items-center justify-center gap-0.5 rounded-full text-[13px] font-medium text-stone-600 aria-[current=page]:bg-emerald-100 aria-[current=page]:text-emerald-900 dark:text-stone-400 dark:aria-[current=page]:bg-emerald-900/50 dark:aria-[current=page]:text-emerald-300}
+}
+</style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-emerald-50 via-stone-50 to-amber-50 bg-fixed pb-32 font-sans text-stone-800 dark:from-stone-950 dark:via-stone-950 dark:to-emerald-950 dark:text-stone-100">
+<svg width="0" height="0" class="absolute"><defs>
+<symbol id="i-map" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></g></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+<symbol id="i-temple" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></g></symbol>
+<symbol id="i-bed" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16M2 8h18a2 2 0 012 2v10M2 17h20M6 8v9"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2M3 12h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></g></symbol>
+<symbol id="i-nav" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8z"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><g stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></g></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5M3 9a3 3 0 006 0 3 3 0 006 0 3 3 0 006 0M5 21V12M19 21V12M3 21h18"/></g></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></g></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h16a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2zM3 7l2-3h11M17 14h.01"/></g></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></g></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><g stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></g></symbol>
+</defs></svg>
+
+<header class="mx-auto mt-4 max-w-xl px-4"><div class="rounded-3xl bg-gradient-to-br from-emerald-200 via-teal-100 to-sky-200 text-emerald-950 shadow-lg shadow-emerald-900/10 dark:from-emerald-900 dark:via-teal-900 dark:to-sky-900 dark:text-emerald-50">
+<div class="mx-auto flex max-w-xl items-center gap-3 px-5 py-4">
+<span class="flex h-12 w-12 items-center justify-center rounded-full bg-white/70 text-emerald-700 dark:bg-white/10 dark:text-emerald-200"><svg class="ic h-6 w-6"><use href="#i-car"/></svg></span>
+<div><h1 class="font-head text-xl font-normal leading-tight">สุราษฎร์ฯ → กรุงเทพฯ</h1>
+<p class="text-sm text-emerald-900 dark:text-emerald-200">17-18 ธ.ค. ถึงปลายทางก่อน 15.00 น.</p></div></div></div></header>
+
+<main class="mx-auto max-w-xl px-4 py-5">
+
+<section data-view="route" class="space-y-5">
+<div class="grid grid-cols-2 gap-3">
+<div class="card"><span class="chip bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-300"><svg class="ic h-4 w-4"><use href="#i-sun"/></svg>วันที่ 17</span>
+<p class="mt-2 text-base">ขับไกล ถึงคลังแม็กบ่าย 3 แล้วค่อยเที่ยว</p></div>
+<div class="card"><span class="chip bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-300"><svg class="ic h-4 w-4"><use href="#i-flag"/></svg>วันที่ 18</span>
+<p class="mt-2 text-base">ตื่นสาย ออกไม่เกิน 11:00 น.</p></div></div>
+
+<div><h2 class="h2"><svg class="ic text-emerald-700 dark:text-emerald-400"><use href="#i-map"/></svg>เส้นทาง</h2>
+<div class="card">
+<ol class="relative ml-4 border-l-2 border-dashed border-emerald-400 dark:border-emerald-800">
+<li class="relative mb-6 ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-emerald-600 text-white ring-4 ring-white dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-pin"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">สุราษฎร์ธานี</p><p class="muted">ต้นทาง ออกตี 4-5 วันที่ 17</p><a class="btn-o mt-2" href="https://www.google.com/maps/search/?api=1&query=9.07517,99.34289" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-pin"/></svg>ดูหมุดต้นทาง</a></li>
+<li class="relative mb-6 ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-stone-200 text-stone-700 ring-4 ring-white dark:bg-stone-700 dark:text-stone-200 dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-car"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">ชุมพร · ประจวบฯ · หัวหิน</p><p class="muted">แวะเติมน้ำมันและกินข้าว (ชุมพรอยู่ห่างกรุงเทพฯ ~460 กม. ประจวบฯ ~290 กม. หัวหิน ~200 กม.)</p></li>
+<li class="relative mb-6 ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-amber-400 text-amber-950 ring-4 ring-white dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-temple"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">เพชรบุรี</p><p class="muted">แวะวัดถ้าเวลาเหลือ (~120 กม. จากกรุงเทพฯ)</p></li>
+<li class="relative mb-6 ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-rose-500 text-white ring-4 ring-white dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-store"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">คลังแม็กพระราม 2 สาขาบางกระดี่</p><p class="muted">จุดแวะ ถึงบ่าย 3 วันที่ 17</p><a class="btn-o mt-2" href="https://www.google.com/maps/search/?api=1&query=13.6294024,100.3998635" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-pin"/></svg>ดูหมุดคลังแม็ก</a></li>
+<li class="relative mb-6 ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-sky-600 text-white ring-4 ring-white dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-bed"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">สมุทรสาคร (มหาชัย)</p><p class="muted">ที่พักคืนวันที่ 17 นอกเขตกรุงเทพฯ</p></li>
+<li class="relative ml-8"><span class="absolute -left-[3.125rem] flex h-9 w-9 items-center justify-center rounded-full bg-emerald-600 text-white ring-4 ring-white dark:ring-stone-900"><svg class="ic h-4 w-4"><use href="#i-flag"/></svg></span>
+<p class="font-head text-[17px] font-medium text-stone-900">ปลายทาง กรุงเทพฯ</p><p class="muted">ออกไม่เกิน 11:00 น. วันที่ 18</p><a class="btn-o mt-2" href="https://www.google.com/maps/search/?api=1&query=13.78361,100.59039" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-pin"/></svg>ดูหมุดปลายทาง</a></li>
+</ol></div></div>
+<a class="btn w-full justify-center" href="https://www.google.com/maps/dir/?api=1&origin=9.07517,99.34289&destination=13.78361,100.59039&waypoints=13.6294024,100.3998635&travelmode=driving" target="_blank" rel="noopener"><svg class="ic"><use href="#i-nav"/></svg>เปิดนำทางใน Google Maps</a>
+</section>
+
+<section data-view="plan" hidden class="space-y-4">
+<h2 class="h2"><svg class="ic text-emerald-700 dark:text-emerald-400"><use href="#i-clock"/></svg>ตารางเวลา</h2>
+<div class="card"><span class="chip bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-300">วันที่ 17 ธ.ค.</span>
+<ul class="mt-3 divide-y divide-stone-100 dark:divide-stone-800">
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">ตี 4-5</b><span class="text-base">ออกจากสุราษฎร์ธานี ขับรวม 9-10 ชม. แวะแค่เติมน้ำมันและกินข้าว</span></li>
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">~15:00</b><span class="text-base">ถึงคลังแม็กพระราม 2 สาขาบางกระดี่</span></li>
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">เย็น</b><span class="text-base">ไปเที่ยววัดช่องลมในมหาชัย แล้วเช็กอินที่พักในสมุทรสาคร อาบน้ำ พัก</span></li></ul></div>
+<div class="card"><span class="chip bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-300">วันที่ 18 ธ.ค. (วันศุกร์)</span>
+<ul class="mt-3 divide-y divide-stone-100 dark:divide-stone-800">
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">เช้า</b><span class="text-base">พักผ่อน เช็กเอาท์ตามสบาย</span></li>
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">ไม่เกิน 11:00</b><span class="text-base">ออกไปปลายทาง ระยะ 55-60 กม. ใช้เวลา 1-1.5 ชม. วันศุกร์รถอาจติด เผื่อเวลาเป็น 2 ชม.</span></li>
+<li class="flex gap-3 py-3"><b class="w-24 shrink-0 font-head text-base text-emerald-900 dark:text-emerald-400">~15:00</b><span class="text-base">ถึงปลายทาง</span></li></ul></div>
+<p class="muted flex gap-2"><svg class="ic h-4 w-4 mt-1"><use href="#i-info"/></svg>ควรเช็กเวลาปิดของวัด ผมยังไม่ได้ตรวจสอบ ระยะทางและเวลาเป็นตัวเลขประมาณการ</p>
+</section>
+
+<section data-view="temples" hidden class="space-y-4">
+<h2 class="h2"><svg class="ic text-emerald-700 dark:text-emerald-400"><use href="#i-temple"/></svg>วัดที่น่าแวะ</h2>
+
+<div class="card"><div class="flex items-start gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"><svg class="ic h-6 w-6"><use href="#i-temple"/></svg></span>
+<div><h3 class="font-head text-[17px] font-medium text-stone-900">วัดช่องลม มหาชัย</h3><p class="muted">วัดในตัวเมืองสมุทรสาคร ตกแต่งสไตล์จีนผสมไทย ไปได้หลังแวะคลังแม็ก</p><span class="chip mt-2 bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-300">ใกล้ที่พัก</span></div></div>
+<div class="mt-3 flex flex-wrap gap-2"><a class="btn-o" href="https://www.google.com/maps/search/?api=1&query=วัดช่องลม+สมุทรสาคร" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและแผนที่</a><button class="btn-o chk" data-k="t4" aria-pressed="false"></button></div></div>
+
+<div class="card"><div class="flex items-start gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"><svg class="ic h-6 w-6"><use href="#i-temple"/></svg></span>
+<div><h3 class="font-head text-[17px] font-medium text-stone-900">วัดมหาธาตุวรวิหาร เพชรบุรี</h3><p class="muted">วัดเก่าแก่กลางเมือง พระปรางค์ 5 ยอด ใช้เวลา 30-45 นาที</p><span class="chip mt-2 bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300">ถ้าเวลาเหลือ</span></div></div>
+<div class="mt-3 flex flex-wrap gap-2"><a class="btn-o" href="https://www.google.com/maps/search/?api=1&query=วัดมหาธาตุวรวิหาร+เพชรบุรี" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและแผนที่</a><button class="btn-o chk" data-k="t1" aria-pressed="false"></button></div></div>
+
+<div class="card"><div class="flex items-start gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"><svg class="ic h-6 w-6"><use href="#i-temple"/></svg></span>
+<div><h3 class="font-head text-[17px] font-medium text-stone-900">พระนครคีรี (เขาวัง)</h3><p class="muted">วัดพระแก้วน้อยบนเขา มีกระเช้าขึ้น ตอนเช้าแสงสวยและไม่ร้อน</p><span class="chip mt-2 bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300">ถ้าเวลาเหลือ</span></div></div>
+<div class="mt-3 flex flex-wrap gap-2"><a class="btn-o" href="https://www.google.com/maps/search/?api=1&query=พระนครคีรี+เขาวัง+เพชรบุรี" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและแผนที่</a><button class="btn-o chk" data-k="t2" aria-pressed="false"></button></div></div>
+
+<div class="card"><div class="flex items-start gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"><svg class="ic h-6 w-6"><use href="#i-temple"/></svg></span>
+<div><h3 class="font-head text-[17px] font-medium text-stone-900">วัดเขาตะเครา</h3><p class="muted">จุดชมวิวเมืองเพชรบุรี</p><span class="chip mt-2 bg-stone-100 text-stone-600 dark:bg-stone-800 dark:text-stone-300">ถ้าเวลาเหลือ</span></div></div>
+<div class="mt-3 flex flex-wrap gap-2"><a class="btn-o" href="https://www.google.com/maps/search/?api=1&query=วัดเขาตะเครา+เพชรบุรี" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและแผนที่</a><button class="btn-o chk" data-k="t3" aria-pressed="false"></button></div></div>
+<p class="muted flex gap-2"><svg class="ic h-4 w-4 mt-1"><use href="#i-info"/></svg>วัดในเพชรบุรีห่างจากที่พักราว 100 กม. ไปได้เฉพาะถ้าออกเช้ามากและเหลือเวลา กดปุ่มดูรูปและแผนที่เพื่อดูรูปจริง</p>
+</section>
+
+<section data-view="stay" hidden class="space-y-4">
+<h2 class="h2"><svg class="ic text-emerald-700 dark:text-emerald-400"><use href="#i-store"/></svg>จุดแวะ</h2>
+<div class="card !bg-rose-50 dark:!bg-rose-950/40"><div class="flex items-start gap-3"><span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-rose-100 text-rose-600 dark:bg-rose-900/40 dark:text-rose-300"><svg class="ic h-6 w-6"><use href="#i-store"/></svg></span>
+<div><h3 class="font-head text-[17px] font-medium text-stone-900">คลังแม็กพระราม 2 สาขาบางกระดี่</h3><p class="muted">ร้านที่ต้องแวะ ถึงบ่าย 3 วันที่ 17 พิกัด 13.6294024, 100.3998635</p></div></div>
+<a class="btn mt-3" href="https://www.google.com/maps/search/?api=1&query=13.6294024,100.3998635" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-pin"/></svg>เปิดตำแหน่ง</a></div>
+
+<h2 class="h2 pt-2"><svg class="ic text-emerald-700 dark:text-emerald-400"><use href="#i-bed"/></svg>ที่พักคืนวันที่ 17 (สมุทรสาคร)</h2>
+<div class="card"><div class="flex items-start justify-between gap-2"><h3 class="font-head text-[17px] font-medium text-stone-900">ทวีสุข เรสซิเดนซ์ มหาชัย</h3><span class="chip shrink-0 bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-300"><svg class="ic h-3.5 w-3.5"><use href="#i-wallet"/></svg>650-750</span></div>
+<p class="muted mt-1">ราคาต่อคืนตามประกาศบน RentHub มีที่จอดรถ ไปปลายทางราว 55-60 กม. 1-1.5 ชม.</p>
+<a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=ทวีสุข+เรสซิเดนซ์+สมุทรสาคร" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></div>
+<div class="card"><div class="flex items-start justify-between gap-2"><h3 class="font-head text-[17px] font-medium text-stone-900">เดอะซีพอร์ต @มหาชัย</h3><span class="chip shrink-0 bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-300"><svg class="ic h-3.5 w-3.5"><use href="#i-wallet"/></svg>750-850</span></div>
+<p class="muted mt-1">ซอยเอกชัย 9/1 ราคาตามประกาศบน RentHub ไปปลายทางราว 55-60 กม. 1-1.5 ชม.</p>
+<a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=เดอะซีพอร์ต+มหาชัย" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></div>
+<div class="card"><div class="flex items-start justify-between gap-2"><h3 class="font-head text-[17px] font-medium text-stone-900">เอ แอนด์ ที เรสซิเดนซ์</h3><span class="chip shrink-0 bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-300"><svg class="ic h-3.5 w-3.5"><use href="#i-wallet"/></svg>600-800</span></div>
+<p class="muted mt-1">ถนนเอกชัย ตรงข้ามสนามกีฬาจังหวัด ราคาตามประกาศบน RentHub ไปปลายทางราว 1-1.5 ชม.</p>
+<a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=เอ+แอนด์+ที+เรสซิเดนซ์+มหาชัย" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></div>
+<p class="muted flex gap-2"><svg class="ic h-4 w-4 mt-1"><use href="#i-info"/></svg>ราคาและห้องว่างเปลี่ยนได้ ตรวจในแผนที่หรือโทรถามก่อนจอง</p>
+
+<h2 class="h2 pt-2">ตัวเลือกถ้าอยากหยุดพักกลางทาง</h2>
+<details class="card"><summary class="flex min-h-[44px] cursor-pointer items-center font-head font-medium">โรงแรม ซัน · เพชรบุรี</summary><p class="muted">ตำบลบ้านหม้อ ใกล้ทางขึ้นกระเช้าเขาวัง</p><a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=โรงแรม+ซัน+เพชรบุรี" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></details>
+<details class="card"><summary class="flex min-h-[44px] cursor-pointer items-center font-head font-medium">ชะอำ เกสท์เฮาส์</summary><p class="muted">ซอยท่ารถทัวร์ ชะอำ เดินไปหาดราว 5 นาที</p><a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=ชะอำ+เกสท์เฮาส์" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></details>
+<details class="card"><summary class="flex min-h-[44px] cursor-pointer items-center font-head font-medium">ชะอำ ลอดจ์ สเต๊กเฮาส์</summary><p class="muted">ถนนร่วมจิตร ซอยลองบีช มีแอร์และตู้เย็นในห้อง</p><a class="btn-o mt-3" href="https://www.google.com/maps/search/?api=1&query=ชะอำ+ลอดจ์+สเต๊กเฮาส์" target="_blank" rel="noopener"><svg class="ic h-4 w-4"><use href="#i-ext"/></svg>ดูรูปและราคา</a></details>
+</section>
+</main>
+
+<nav aria-label="เมนูหลัก" class="fixed inset-x-3 z-20 mx-auto max-w-xl rounded-full bg-white p-1.5 shadow-[0_8px_30px_rgba(6,78,59,0.3)] ring-1 ring-emerald-900/15" style="bottom:calc(12px + env(safe-area-inset-bottom,0px))">
+<div class="mx-auto flex max-w-xl gap-1">
+<a href="#route" class="tab"><svg class="ic"><use href="#i-map"/></svg>เส้นทาง</a>
+<a href="#plan" class="tab"><svg class="ic"><use href="#i-clock"/></svg>เวลา</a>
+<a href="#temples" class="tab"><svg class="ic"><use href="#i-temple"/></svg>วัด</a>
+<a href="#stay" class="tab"><svg class="ic"><use href="#i-bed"/></svg>ที่พัก</a></div></nav>
+
+<script>
+var V=["route","plan","temples","stay"];
+function show(){var h=location.hash.slice(1);if(V.indexOf(h)<0)h="route";
+document.querySelectorAll("[data-view]").forEach(function(s){s.hidden=s.dataset.view!==h});
+document.querySelectorAll("nav a").forEach(function(a){a.setAttribute("aria-current",a.getAttribute("href")==="#"+h?"page":"false")});
+window.scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+var S={};try{S=JSON.parse(localStorage.getItem("trip-visited")||"{}")}catch(e){}
+document.querySelectorAll(".chk").forEach(function(b){var k=b.dataset.k;
+function paint(){var on=!!S[k];b.setAttribute("aria-pressed",on?"true":"false");
+b.innerHTML='<svg class="ic h-4 w-4"><use href="#i-check"/></svg>'+(on?"แวะแล้ว":"ทำเครื่องหมายว่าแวะ");
+b.classList.toggle("!bg-emerald-500",on);b.classList.toggle("!text-white",on)}
+paint();b.addEventListener("click",function(){S[k]=!S[k];paint();try{localStorage.setItem("trip-visited",JSON.stringify(S))}catch(e){}})});
+</script>
+</body>
+</html>
